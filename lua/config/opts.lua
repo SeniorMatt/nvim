@@ -28,4 +28,4 @@ vim.api.nvim_create_autocmd("FileType", {
 
 -- Change the colorscheme
 -- vim.cmd.colorscheme "minimalist"
--- vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
+vim.api.nvim_set_hl(0, "Normal", { bg = "none" })

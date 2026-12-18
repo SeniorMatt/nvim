@@ -14,8 +14,8 @@ return {
 			animation = false,
 			sidebar_filetypes = {
 				-- Use the default values: {event = 'BufWinLeave', text = '', align = 'left'}
-				-- NvimTree = true,
-				-- ['neo-tree'] = {event = 'BufWipeout'},
+				NvimTree = true,
+				['neo-tree'] = {event = 'BufWipeout'},
 			},
 		},
 		lazy = false,
